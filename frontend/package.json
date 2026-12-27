@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@vueuse/core": "^14.4.0",
-    "axios": "^1.21.0",
+    "axios": "^1.22.0",
     "marked": "^18.1.2",
     "markmap-lib": "^0.18.12",
     "markmap-view": "^0.18.12",
